@@ -19,7 +19,7 @@
 １）PCのbiosで仮想化を有効にする。  
 ```
 AI による概要
-[詳細](https://support.google.com/websearch?p=ai_overviews&hl=ja)
+
 PCのBIOSで仮想化を有効にするには、次の手順に従います。
 電源をオンにして、BIOSを起動します。﻿
 BIOSで「セキュリティ」タブを選択します。﻿
