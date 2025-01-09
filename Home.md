@@ -1,6 +1,7 @@
 ## WSL+Ubuntu+rfriendsでラジオ番組を録音しよう  
   
 　Windows サブシステム (WSL) では簡単にUbuntuが利用できます。それにrfriendsをインストールしてラジオ録音を楽しもうという企画です。  
+![20241115110441](https://github.com/user-attachments/assets/eb8dcff9-fc62-42d7-86b0-009da6d93390)
   
 初版：2024/11/15  
 改版：2025/01/09  
@@ -39,6 +40,7 @@ PowerShell(管理者)を起動し、以下のコマンドを実行します。( 
 PS> wsl --update  
 PS> wsl --install  
 ```  
+![20241115111210](https://github.com/user-attachments/assets/52960a39-6746-4d94-9f54-69c0913f3176) 
   
 一旦、Windowsを再起動してください。  
   
@@ -96,7 +98,10 @@ Ubunutu 24.04 が実行されています。
 ```  
 $ df  
 ```  
-  
+ 
+![20241116100019](https://github.com/user-attachments/assets/a7ddf83a-13fc-49ff-8fc8-6bcd83f79d6b)
+
+ 
 C:\  が /mnt/c にマウントされています。バージョンによっては/media/c の場合もあります。その場合はrfriendsの録音ディレクトリの変更が必要です。  
   
 4）Ubuntuのターミナルに以下を入力します。  
@@ -143,6 +148,8 @@ PS> wsl --shutdown
   
 タスクバーの検索ボックスに"ubuntu"と入力してUbuntu を実行します。  
   
+![20241116034640](https://github.com/user-attachments/assets/6b15c5f7-f855-4785-87c0-0112dae2cbae)
+
 ### 5.2 rfriends3のWebサーバへのアクセス  
   
 　4.でメモをしたIPアドレスを使ってrfriends3にアクセスします。  
@@ -153,12 +160,17 @@ xxx.xxx.xxx.xxx:8000
   
 と入力し、以下のような画面が出たら成功です。ブックマークすると便利です。  
   
+![20241116030429](https://github.com/user-attachments/assets/ba23cb33-6c33-474f-9b48-967d26b54f1e)
+
 ### 5.3 rfrirnds3を最新にアップデート  
   
 ヘルプ - システム更新(SYS)  
   
 により、rfriends3を開発版（1.1.2-a03以上）にupdateします。  
-  
+ 
+![20241116041011](https://github.com/user-attachments/assets/7bf32fb3-2bcb-403d-9dab-5fcdb818209a)
+ 
+
 以降、バージョンによりメニュー番号が異なっている可能性があります。  
   
 ### 5.4 デイリー処理の登録  
@@ -169,20 +181,29 @@ xxx.xxx.xxx.xxx:8000
   
 を選択し、crontab登録をクリックします。これにより、指定した時刻に予約・録音ができるようになります。  
   
+![20241116041030](https://github.com/user-attachments/assets/04d6e0e4-db13-4b0d-8023-a96e94f29c93)
+
 　Windowsの場合、24時間稼働を想定していないことが多いので、さらにスリープしない設定が必要です。  
   
 ホストPC - 設定 > システム > 電源 > 画面およびスリープのタイムアウト  
   
 次の時間の経過後にデバイスをスリープ状態にする - なし  
   
+![20241116025514](https://github.com/user-attachments/assets/0c9e8961-72ce-4edc-8bdc-4ae2d15047c0)
+
 ## 6．確認テスト  
   
 Timefree - 録音・聴取  
   
 で、１，２個試しに録音してみてください。  
   
+![20241116030452](https://github.com/user-attachments/assets/c3ec6aaa-e7c6-453f-8c3f-f6b91cc53605)
+
+
 　録音が終了したら、ホストPCのディレクトリC:\rf3\usrを参照してください。録音したファイルがtimefree以下に見つかるとおもいます。  
   
+![20241116030600](https://github.com/user-attachments/assets/536c241c-4184-4080-ba7b-6497b59350ac)
+
 　以上で、rfriendsのインストールは終了です。  
   
 ## ７．その他  
